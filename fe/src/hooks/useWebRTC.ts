@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, useCallback } from 'react';
 import { io, Socket } from 'socket.io-client';
 
-const SIGNALING_SERVER = 'http://localhost:3002';
+const SIGNALING_SERVER = 'https://doc-production-fad9.up.railway.app';
 
 const getUserId = () => {
   let id = localStorage.getItem('webrtc_user_id');
