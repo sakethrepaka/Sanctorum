@@ -1,29 +1,36 @@
 # Sanctorum
 
-A React frontend project built with:
+A monorepo with a React frontend and backend.
 
-- **React 19** + **TypeScript**
-- **Vite** – fast build tool and dev server
-- **Tailwind CSS v4** – utility-first CSS
-- **shadcn/ui** – component library (Base UI + Lucide icons)
+## Project Structure
+
+- **fe/** – React frontend (Vite, TypeScript, Tailwind, shadcn/ui)
+- **backend/** – Backend (to be implemented)
 
 ## Quick Start
 
+### Frontend
+
 ```bash
+cd fe
 npm install
 npm run dev
 ```
 
-## Scripts
+## Frontend Scripts
 
-| Command     | Description                |
-| ----------- | -------------------------- |
+Run from the `fe/` directory:
+
+| Command | Description |
+| ------- | ----------- |
 | `npm run dev` | Start dev server (localhost:5173) |
-| `npm run build` | Production build           |
-| `npm run preview` | Preview production build    |
-| `npm run lint` | Run ESLint                 |
+| `npm run build` | Production build |
+| `npm run preview` | Preview production build |
+| `npm run lint` | Run ESLint |
 
 ## Adding shadcn components
+
+From the `fe/` directory:
 
 ```bash
 npx shadcn@latest add [component-name]

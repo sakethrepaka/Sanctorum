@@ -142,6 +142,8 @@ export function useMediaDevices(): UseMediaDevicesReturn {
     setActiveAudioDeviceId(null)
   }, [stream])
 
+  console.log(stream?.getVideoTracks().forEach((track) => console.log(track)))
+
   const toggleCamera = useCallback(() => {
     if (!stream) return
     const videoTrack = stream.getVideoTracks()[0]
@@ -196,6 +198,7 @@ export function useMediaDevices(): UseMediaDevicesReturn {
     },
     [stream]
   )
+  
 
   return {
     videoDevices,
